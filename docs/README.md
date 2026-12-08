@@ -57,6 +57,10 @@ The checks cover all 96 bilingual combinations, exact source references, verbati
 
 Before release, inspect the page in an actual browser at narrow and wide widths. Exercise the language switch, all four modes, each cue and persona, Arrow keys/Home/End in the mode tabs, keyboard focus, copy fallback, downloads, reduced motion, and zoom. Confirm that the page has no horizontal overflow and that text remains readable. Review references and repository links as part of release preparation.
 
+## Narrow viewport review
+
+Open [tests/responsive.html](tests/responsive.html) to inspect the same page in embedded viewports of 320, 390 and 768 CSS pixels. These are real browser frames with their own layout widths, not device emulation. They do not test touch input, operating-system text scaling or a screen reader. The review page contains only the existing synthetic demo.
+
 ## Public source links
 
 The site independently summarizes a small number of methodological references and links to their original publications. It does not reproduce a third party’s protected interview protocol, images, or templates.

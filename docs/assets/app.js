@@ -59,7 +59,7 @@
       if (typeof value === "string") element.setAttribute("aria-label",value);
     });
     const languageToggle = byId("language-toggle");
-    languageToggle.textContent = state.locale === "zh-CN" ? "EN ↗" : "中文 ↗";
+    languageToggle.textContent = state.locale === "zh-CN" ? "EN" : "中文";
     languageToggle.lang = state.locale === "zh-CN" ? "en" : "zh-CN";
     languageToggle.setAttribute("aria-label",state.locale === "zh-CN" ? "Switch to English" : "切换为简体中文");
     modeButtons.forEach(button => {
