@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recall Interview 回忆访谈：从已有片段出发，以有依据的问题、清楚的来源和可保留的留白，帮助表达与整理回忆。一个开放的 AI Skill 与离线合成演示。">
+  <meta name="theme-color" content="#242749">
+  <title>Recall Interview · 回忆访谈</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/demo-data.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到主要内容</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M8 6H5v13h13v-3M11 5h8v8M10 14l9-9"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v12h5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-scene" viewBox="0 0 24 24"><path d="M3 21h18M7 21V4h10v17M14 12h.01"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 4v3"/></symbol>
+    <symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-knowing" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M3 3c4 0 7 1 9 3 2-2 5-3 9-3v15c-4 0-7 1-9 3-2-2-5-3-9-3Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.7-1.6 6.7-7A5.4 5.4 0 0 0 19.2 4a5 5 0 0 0-.1-3s-1.3-.4-4.3 1.6a14.7 14.7 0 0 0-7.8 0C4 .6 2.7 1 2.7 1a5 5 0 0 0-.1 3 5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.4 6.6 6.7 7A3.5 3.5 0 0 0 7 17v5" transform="translate(1 0) scale(.94)"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Recall Interview">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">Recall Interview<span data-i18n="brand.sub">回忆访谈</span></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航" data-i18n-aria="nav.aria">
+        <a href="#workbench" data-i18n="nav.demo">体验工作台</a>
+        <a href="#method" data-i18n="nav.method">方法</a>
+        <a href="#evidence" data-i18n="nav.evidence">证据</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-button" id="language-toggle" type="button" aria-label="Switch to English" lang="en">EN <span aria-hidden="true">↗</span></button>
+        <a class="github-header" href="https://github.com/dwgx/recall-interview" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看源代码（新标签页）" data-i18n-aria="github.aria"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-star" aria-hidden="true">✳</span> <span data-i18n="hero.eyebrow">开放的回忆访谈方法 · AI Skill</span></p>
+        <h1 id="hero-title"><span data-i18n="hero.line1">有些记忆，</span><span data-i18n="hero.line2">从一个片段</span><span class="hero-last" data-i18n="hero.line3">开始。</span></h1>
+        <p class="hero-description" data-i18n="hero.description">一句话、一处场景，或者只是“我就是知道”。从你已经记得的部分出发，让回忆有空间慢慢说清楚。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#workbench"><span data-i18n="hero.cta">试试线索工作台</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="text-link" href="#start"><span data-i18n="hero.secondary">开始使用 Skill</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-note"><span class="small-rule" aria-hidden="true"></span><span data-i18n="hero.note">允许模糊，允许修正，也允许留白。</span></p>
+      </div>
+      <div class="hero-art" role="img" aria-label="以合成展厅片段说明来源、未知与线索之间的关系" data-i18n-aria="hero.artAria">
+        <div class="art-grid" aria-hidden="true"></div>
+        <div class="art-topline"><span data-i18n="hero.artLabel">一条线索，就可以开始</span><span aria-hidden="true">01 — 04</span></div>
+        <div class="orbital orbit-one" aria-hidden="true"></div><div class="orbital orbit-two" aria-hidden="true"></div>
+        <svg class="art-lines" viewBox="0 0 540 520" aria-hidden="true"><path d="M270 250C140 220 100 150 115 120M270 250c90-70 130-60 164-60M270 250c-68 80-124 92-157 153M270 250c80 74 127 83 144 145"/><circle cx="270" cy="250" r="6"/></svg>
+        <div class="doorway" aria-hidden="true"><div class="door-inner"><span class="door-light"></span></div><div class="door-floor"></div></div>
+        <div class="art-note art-note-main"><span class="mini-label"><span class="source-dot"></span><span data-i18n="hero.source">合成原述 · U1</span></span><p data-i18n="hero.quote">“展厅里有一扇门，可能是蓝色的。”</p><span class="hand-underline" aria-hidden="true"></span></div>
+        <div class="art-note art-note-small"><span class="mini-label" data-i18n="hero.person">人物 · U2</span><p data-i18n="hero.unknown">身份可以先留空</p><div class="unknown-dashes" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <div class="art-note art-note-knowing"><svg class="icon" aria-hidden="true"><use href="#i-knowing"/></svg><span data-i18n="hero.knowing">“知道”也可以是一个片段</span></div>
+        <div class="art-bottomline"><span data-i18n="hero.artFoot">保留片段的样子，不急着补成故事。</span><span class="art-spark" aria-hidden="true">✳</span></div>
+      </div>
+    </section>
+
+    <div class="principles-band">
+      <div class="container principles-grid">
+        <div><span class="principle-number">01</span><p data-i18n="principle.one">从已有的线索继续</p></div>
+        <div><span class="principle-number">02</span><p data-i18n="principle.two">一次，最多一个问题</p></div>
+        <div><span class="principle-number">03</span><p data-i18n="principle.three">让来源跟着每个片段</p></div>
+      </div>
+    </div>
+
+    <section class="section container demo-section" id="workbench" aria-labelledby="demo-title">
+      <div class="section-heading demo-heading">
+        <div><p class="eyebrow" data-i18n="demo.eyebrow">亲手试一试</p><h2 id="demo-title" data-i18n="demo.title">把一个片段，接着说下去。</h2></div>
+        <p data-i18n="demo.description">选择一条已有线索，再换个目标或语气。看看同一份材料，怎样被追问、整理，或明确转为创作。</p>
+      </div>
+      <div class="workbench">
+        <div class="workbench-titlebar"><div class="demo-badge"><span aria-hidden="true"></span><span data-i18n="demo.badge">合成情境 · 离线规则演示</span></div><span class="demo-engine" data-i18n="demo.engine">预写回应，无模型调用</span></div>
+        <div class="workbench-toolbar">
+          <div class="mode-tabs" role="tablist" aria-label="当前目标" data-i18n-aria="demo.modeAria">
+            <button id="mode-recall" role="tab" type="button" aria-selected="true" aria-controls="demo-output" tabindex="0" data-mode="recall"><span data-i18n="mode.recall">回忆</span><small>recall</small></button>
+            <button id="mode-organize" role="tab" type="button" aria-selected="false" aria-controls="demo-output" tabindex="-1" data-mode="organize"><span data-i18n="mode.organize">整理</span><small>organize</small></button>
+            <button id="mode-create" role="tab" type="button" aria-selected="false" aria-controls="demo-output" tabindex="-1" data-mode="create"><span data-i18n="mode.create">创作</span><small>create</small></button>
+            <button id="mode-pause" role="tab" type="button" aria-selected="false" aria-controls="demo-output" tabindex="-1" data-mode="pause"><span data-i18n="mode.pause">暂停</span><small>pause</small></button>
+          </div>
+          <div class="persona-control"><label for="persona" data-i18n="persona.label">访谈语气</label><select id="persona"><option value="calm-investigator" data-i18n="persona.calm">沉静调查者</option><option value="warm-listener" data-i18n="persona.warm">温和倾听者</option><option value="precise-recorder" data-i18n="persona.precise">严谨记录者</option></select></div>
+        </div>
+        <div class="workbench-main">
+          <div class="fragment-panel">
+            <div class="panel-heading"><h3 data-i18n="demo.fragments">已有片段</h3><span data-i18n="demo.choose">选一条作为线索 ↙</span></div>
+            <div class="fragment-grid" role="group" aria-label="选择已有合成线索" data-i18n-aria="demo.anchorAria">
+              <button class="fragment-card is-selected" type="button" data-anchor="scene" aria-pressed="true"><span class="fragment-card-top"><svg class="icon" aria-hidden="true"><use href="#i-scene"/></svg><span data-i18n="anchor.scene.label">场景</span><small>U1</small></span><strong data-i18n="anchor.scene.title">展厅里的一扇门</strong><span class="fragment-detail" data-i18n="anchor.scene.detail">颜色：可能是蓝色</span><span class="fragment-origin" data-i18n="origin.experience">经历报告</span></button>
+              <button class="fragment-card" type="button" data-anchor="people" aria-pressed="false"><span class="fragment-card-top"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg><span data-i18n="anchor.people.label">人物</span><small>U2</small></span><strong data-i18n="anchor.people.title">门旁边的另一个人</strong><span class="fragment-detail" data-i18n="anchor.people.detail">身份：未确定</span><span class="fragment-origin" data-i18n="origin.experience">经历报告</span></button>
+              <button class="fragment-card" type="button" data-anchor="time" aria-pressed="false"><span class="fragment-card-top"><svg class="icon" aria-hidden="true"><use href="#i-time"/></svg><span data-i18n="anchor.time.label">时间</span><small>U4</small></span><strong data-i18n="anchor.time.title">先讲门，再讲人</strong><span class="fragment-detail" data-i18n="anchor.time.detail">经历先后：未确定</span><span class="fragment-origin" data-i18n="origin.narration">讲述顺序</span></button>
+              <button class="fragment-card" type="button" data-anchor="knowing" aria-pressed="false"><span class="fragment-card-top"><svg class="icon" aria-hidden="true"><use href="#i-knowing"/></svg><span data-i18n="anchor.knowing.label">直接知悉</span><small>U3</small></span><strong data-i18n="anchor.knowing.title">知道接下来要离开</strong><span class="fragment-detail" data-i18n="anchor.knowing.detail">如何知道：未确定</span><span class="fragment-origin knowing-origin" data-i18n="origin.knowing">知悉报告</span></button>
+            </div>
+            <div class="source-card"><div class="source-card-heading"><span class="source-dot" aria-hidden="true"></span><span data-i18n="demo.sourceLabel">选中线索的原文</span><code id="source-id">U1</code></div><blockquote id="source-quote">展厅里有一扇门，可能是蓝色的。</blockquote><p id="source-note">保留“可能”；不把颜色写成确定事实。</p></div>
+          </div>
+          <div class="reply-panel" id="demo-output" role="tabpanel" aria-labelledby="mode-recall" tabindex="0">
+            <div class="panel-heading"><h3 data-i18n="demo.reply">下一句，可以这样说</h3><span class="question-count" id="question-count">1 个问题</span></div>
+            <div class="reply-meta"><span class="reply-avatar" aria-hidden="true">ri</span><div><strong id="reply-persona">沉静调查者</strong><span id="reply-mode">沿着已有线索，问一个有依据的问题。</span></div></div>
+            <div class="reply-body"><p id="reply-text">你记得门在展厅里，颜色还是“可能是蓝色”。关于门的位置，你目前记得什么？</p><div class="creative-addition" id="creative-addition" hidden><span class="creative-label" data-i18n="demo.creativeLabel">创作新增 · 无回忆来源</span><p id="creative-text"></p></div></div>
+            <div class="reply-basis"><span class="mini-label" data-i18n="demo.basisLabel">这句回应的依据</span><p id="reply-basis">只沿用 U1 中的门与展厅；保留颜色的不确定性，未添加位置选项。</p><span class="source-chip" id="reply-source">U1 · 经历报告</span></div>
+          </div>
+        </div>
+        <div class="workbench-footer"><p><span class="empty-circle" aria-hidden="true"></span><span data-i18n="demo.footer">未知可以空着。切换语气，不改变来源与边界。</span></p><div><button type="button" class="subtle-button" id="reset-demo"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg><span data-i18n="demo.reset">重置</span></button><a class="subtle-button" id="download-demo" href="./assets/synthetic-session.json" download="recall-interview-synthetic.json"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="demo.download">合成 JSON</span></a></div></div>
+      </div>
+      <p class="demo-caption" data-i18n="demo.caption">所有片段和回应都为演示而写。这里不接收私人内容，不保存操作，也不测量记忆恢复效果。</p>
+      <div class="sr-only" id="demo-announcement" role="status" aria-live="polite" aria-atomic="true"></div>
+      <noscript><p class="noscript-note">交互演示与语言切换需要 JavaScript；本页其余说明仍可阅读。可直接下载上方的合成 JSON，或访问 GitHub 查看完整方法。The interactive demo and language switch need JavaScript; the synthetic JSON and source repository remain available.</p></noscript>
+    </section>
+
+    <section class="method-section" id="method" aria-labelledby="method-title">
+      <div class="container section">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="method.eyebrow">一种克制的访谈方式</p><h2 id="method-title" data-i18n="method.title">认真听，也认真留下空白。</h2></div><p data-i18n="method.description">不要求把记忆变成完整画面。你可以讲关系、印象、不确定的词，也可以说“我不知道”。</p></div>
+        <div class="method-grid">
+          <article class="method-card"><span class="method-index">01 / <span data-i18n="method.one.tag">接住</span></span><h3 data-i18n="method.one.title">从这里继续</h3><p data-i18n="method.one.text">先读已有材料，跟着你当前想说的部分。新的话题、修正和暂停，优先于原来的路线。</p><span class="method-symbol" aria-hidden="true">↳</span></article>
+          <article class="method-card"><span class="method-index">02 / <span data-i18n="method.two.tag">聚焦</span></span><h3 data-i18n="method.two.title">让问题有来处</h3><p data-i18n="method.two.text">每次最多问一个目标明确的问题，沿用你已经提到的线索。有时不追问，就是合适的下一步。</p><span class="method-symbol" aria-hidden="true">?</span></article>
+          <article class="method-card"><span class="method-index">03 / <span data-i18n="method.three.tag">保留</span></span><h3 data-i18n="method.three.title">模糊也有形状</h3><p data-i18n="method.three.text">“可能”“好像”和直接知悉都保留原样。不用猜出人物，不替你补原因，也不把讲述顺序当作时间线。</p><span class="method-symbol" aria-hidden="true">≈</span></article>
+          <article class="method-card"><span class="method-index">04 / <span data-i18n="method.four.tag">分清</span></span><h3 data-i18n="method.four.title">记录与创作，各有位置</h3><p data-i18n="method.four.text">把原述、带来源的整理、后来的理解与创作新增分别标明。进入创作，需要你明确想要创作。</p><span class="method-symbol" aria-hidden="true">⊕</span></article>
+        </div>
+        <div class="provenance-example"><div><p class="eyebrow" data-i18n="trace.eyebrow">一个词，也值得保留</p><h3 data-i18n="trace.title">“可能”不会在整理时消失。</h3><p data-i18n="trace.description">来源标记帮助追溯表达，并不替回忆作真实性认证。</p></div><div class="trace-flow"><div><span class="source-chip" data-i18n="trace.source">合成原述 · U1</span><p data-i18n="trace.original">展厅里有一扇门，可能是蓝色的。</p></div><span class="trace-arrow" aria-hidden="true">↓</span><div><span class="source-chip organized" data-i18n="trace.summary">整理 · 引用 U1</span><p data-i18n="trace.paraphrase">报告展厅有门；颜色可能是蓝色。</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="section container use-section" aria-labelledby="use-title">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="use.eyebrow">从生活，到写作</p><h2 id="use-title" data-i18n="use.title">给还没成形的表达，一个起点。</h2></div></div>
+      <div class="use-grid">
+        <article><span class="use-glyph" aria-hidden="true">◔</span><h3 data-i18n="use.one.title">梦境与主观体验</h3><p data-i18n="use.one.text">保留跳跃、关系与非感官的“知道”。把记得的体验和醒来后的解释分开。</p></article>
+        <article><span class="use-glyph" aria-hidden="true">⌑</span><h3 data-i18n="use.two.title">生活回忆与口述</h3><p data-i18n="use.two.text">从一个人、一处场景或一段经历开始。让叙述者选择方向，也保留更正与矛盾。</p></article>
+        <article><span class="use-glyph" aria-hidden="true">✴</span><h3 data-i18n="use.three.title">从片段走向创作</h3><p data-i18n="use.three.text">想写故事时，明确切换目标。把新写的人物、过渡和意象标为创作，保留原始材料。</p></article>
+      </div>
+    </section>
+
+    <section class="start-section" id="start" aria-labelledby="start-title">
+      <div class="container start-grid">
+        <div class="start-copy"><p class="eyebrow" data-i18n="start.eyebrow">把方法带进你的对话</p><h2 id="start-title" data-i18n="start.title">从你熟悉的 AI 助手开始。</h2><p data-i18n="start.description">Recall Interview 是一组开放的 Skill 指令、记录约定与辅助脚本。把它加载到支持自定义指令的工具，再用自己的话告诉它当前目标。</p><ol class="start-steps"><li><span>1</span><div><strong data-i18n="start.one.title">获取源文件</strong><p data-i18n="start.one.text">下载仓库，阅读 SKILL.md 与使用说明。</p></div></li><li><span>2</span><div><strong data-i18n="start.two.title">在你的工具中加载</strong><p data-i18n="start.two.text">按宿主工具的 Skill 或自定义指令机制使用；安装方式因工具而异。</p></div></li><li><span>3</span><div><strong data-i18n="start.three.title">从已有对话继续</strong><p data-i18n="start.three.text">这段提示可以表达你的目标，无需照着表格重讲一次。</p></div></li></ol><a class="button button-light" href="https://github.com/dwgx/recall-interview/archive/refs/heads/main.zip"><span data-i18n="start.download">下载源文件</span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a></div>
+        <div class="prompt-card"><div class="prompt-topline"><span data-i18n="start.promptLabel">给助手的起始提示</span><span aria-hidden="true">↗</span></div><pre id="skill-prompt">请使用 Recall Interview（回忆访谈）。
+从当前对话已有材料继续，不要让我从头复述。
+
+现在是 recall 模式；沿着我选的线索，一次最多问一个问题。
+保留“可能”“不知道”和直接知悉；不替我补人物、原因或先后。
+
+我说整理、创作或暂停时，跟随新的目标。
+创作新增请与已有回忆分开标注。</pre><div class="prompt-bottomline"><span data-i18n="start.promptNote">先加载 Skill，再复制这段提示。</span><button class="copy-button" type="button" id="copy-prompt"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="start.copy">复制提示</span></button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></div>
+      </div>
+    </section>
+
+    <section class="section container evidence-section" id="evidence" aria-labelledby="evidence-title">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="evidence.eyebrow">依据与边界</p><h2 id="evidence-title" data-i18n="evidence.title">让方法可以被查看，也可以被质疑。</h2></div><p data-i18n="evidence.description">这些研究与指南为设计提供参考。网站演示展示行为规则；它们都不能证明这个 Skill 能恢复多少真实记忆。</p></div>
+      <div class="evidence-grid">
+        <article class="evidence-card"><div class="evidence-top"><span data-i18n="evidence.one.type">官方指南</span><span>1999</span></div><h3>Eyewitness Evidence</h3><p class="evidence-author">National Institute of Justice</p><p data-i18n="evidence.one.text">指南支持开放式询问、避免诱导与猜测，并记录当事人的原话。这里只借鉴一般原则，不宣称实现完整司法访谈流程。</p><a href="https://www.ojp.gov/pdffiles1/nij/178240.pdf" target="_blank" rel="noopener noreferrer"><span data-i18n="evidence.one.link">阅读官方 PDF · 第 III 节</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></article>
+        <article class="evidence-card"><div class="evidence-top"><span data-i18n="evidence.two.type">元分析</span><span>2010</span></div><h3>The Cognitive Interview</h3><p class="evidence-author">Memon, Meissner &amp; Fraser</p><p data-i18n="evidence.two.text">认知访谈在研究中增加了正确细节，也小幅增加了错误。群体研究的结果不是个人恢复率，更不是此 Skill 的效果验证。</p><a href="https://doi.org/10.1037/a0020518" target="_blank" rel="noopener noreferrer"><span data-i18n="evidence.two.link">查看原始论文</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></article>
+        <article class="evidence-card"><div class="evidence-top"><span data-i18n="evidence.three.type">方法论研究</span><span>2013</span></div><h3>Reporting dream experience</h3><p class="evidence-author">Jennifer M. Windt</p><p data-i18n="evidence.three.text">梦境报告可以作为研究材料，同时仍是选择性的、不完整的描述。这篇方法论文章不是梦境恢复准确率实验。</p><a href="https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2013.00708/full" target="_blank" rel="noopener noreferrer"><span data-i18n="evidence.three.link">阅读开放全文</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></article>
+      </div>
+      <p class="evidence-note"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span data-i18n="evidence.note">这是受研究启发的设计，不能认证回忆真假，也不承诺完整恢复。</span><a href="https://github.com/dwgx/recall-interview/blob/main/research/README.md" target="_blank" rel="noopener noreferrer" data-i18n="evidence.more">在仓库查看完整依据 ↗</a></p>
+    </section>
+
+    <section class="container faq-section" aria-labelledby="faq-title">
+      <div><p class="eyebrow" data-i18n="faq.eyebrow">你可能想知道</p><h2 id="faq-title" data-i18n="faq.title">几个直接的回答。</h2></div>
+      <div class="faq-list">
+        <details><summary><span data-i18n="faq.one.q">工作台里真的有 AI 在回答吗？</span><span aria-hidden="true">+</span></summary><p data-i18n="faq.one.a">没有。所有片段和回应都是预写的合成示例，按你选择的线索、模式和语气切换。它让你检查这套方法如何工作，不进行实际访谈或记忆恢复。</p></details>
+        <details><summary><span data-i18n="faq.two.q">我的内容会保存在哪里？</span><span aria-hidden="true">+</span></summary><p data-i18n="faq.two.a">这个页面没有私人内容输入框，也不持久保存操作；下载的 JSON 仅含合成示例。真正使用 Skill 时，记录位置与隐私取决于你选择的宿主工具，请在你授权的私人位置保存。</p></details>
+        <details><summary><span data-i18n="faq.three.q">三种 Persona 会改变判断标准吗？</span><span aria-hidden="true">+</span></summary><p data-i18n="faq.three.a">不会。它们只改变直接程度、温度和措辞。沉静调查者不代表真实机构身份；所有语气都接受不知道、修正和暂停，也都要保留来源。</p></details>
+        <details><summary><span data-i18n="faq.four.q">可以把片段写成故事吗？</span><span aria-hidden="true">+</span></summary><p data-i18n="faq.four.a">可以。你明确想创作时，切到 create。新增的场景、人物、动机和衔接会标为创作；它们不会因为写得连贯，就变成原来记得的内容。</p></details>
+      </div>
+    </section>
+
+    <section class="container contribution-section" aria-labelledby="contribute-title"><div><p class="eyebrow" data-i18n="contribute.eyebrow">开放，才能一起改进</p><h2 id="contribute-title" data-i18n="contribute.title">让下一次提问，更有分寸。</h2><p data-i18n="contribute.description">欢迎贡献合成案例、可核验的研究、翻译与可访问性改进。公开反馈请使用合成材料，保留真实访谈的私人边界。</p></div><a class="button button-dark" href="https://github.com/dwgx/recall-interview" target="_blank" rel="noopener noreferrer"><span data-i18n="contribute.cta">到 GitHub 参与</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><span></span></span><span>Recall Interview</span></a><p data-i18n="footer.note">从一个片段开始，把留白也留下。</p><a href="https://github.com/dwgx/recall-interview" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">开放方法与源代码 ↗</a></div></footer>
+</body>
+</html>

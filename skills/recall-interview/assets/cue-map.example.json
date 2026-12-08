@@ -1,0 +1,99 @@
+{
+  "cue_map_version": "0.1-example",
+  "synthetic": true,
+  "notice": "Illustrative sidecar, not accepted by validate_session.py. All content is invented for demonstration.",
+  "mode": "organize",
+  "records": [
+    {
+      "id": "U1",
+      "text": "我记得展厅和走廊，还有一张唱片；它们的先后顺序不清楚。",
+      "speaker": "user",
+      "source_timestamp": null
+    },
+    {
+      "id": "U2",
+      "text": "那条旧笔记写着周五，但我自己不记得是哪天。",
+      "speaker": "user",
+      "source_timestamp": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N1",
+      "label": "展厅",
+      "view": "scene",
+      "source_refs": [
+        {
+          "record_id": "U1",
+          "quote": "展厅"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "label": "走廊",
+      "view": "scene",
+      "source_refs": [
+        {
+          "record_id": "U1",
+          "quote": "走廊"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "label": "一张唱片",
+      "view": "fragment",
+      "source_refs": [
+        {
+          "record_id": "U1",
+          "quote": "一张唱片"
+        }
+      ]
+    }
+  ],
+  "grouping_origin": "assistant_provisional_organization",
+  "relations": [],
+  "unresolved": [
+    {
+      "text": "先后顺序不清楚",
+      "source_refs": [
+        {
+          "record_id": "U1",
+          "quote": "它们的先后顺序不清楚"
+        }
+      ]
+    },
+    {
+      "text": "空间连接未说明",
+      "origin": "assistant_observation_of_missing_information"
+    }
+  ],
+  "cue_exposures": [
+    {
+      "id": "E1",
+      "kind": "existing_note",
+      "artifact_label": "本人提到的旧笔记",
+      "artifact_access": "not_accessed_by_assistant",
+      "known_before": [
+        "U1"
+      ],
+      "exposure_timestamp": null,
+      "exposure_time_basis": "user reports having read it; exact time unavailable",
+      "report_after": "U2"
+    }
+  ],
+  "outcomes": [
+    {
+      "kind": "information_from_record",
+      "text": "本人说旧笔记写着周五；助手尚未读取笔记，日期回忆仍未知。",
+      "exposure_ref": "E1",
+      "source_refs": [
+        {
+          "record_id": "U2",
+          "quote": "那条旧笔记写着周五，但我自己不记得是哪天。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+name: Interview behavior / 访谈行为
+description: Report a useful interaction or a concrete failure using a synthetic example.
+title: "[behavior] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic or genuinely redacted material. 请勿在公开 Issue 中提交私人录音、身份信息或他人的原始经历。"
+  - type: input
+    id: version
+    attributes:
+      label: Skill version / 版本
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Small synthetic conversation / 简短合成对话
+      description: Include the relevant previous messages and the current request.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual assistant reply / 实际回复
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: What helped or failed / 哪里有帮助或出错
+      description: Describe the concrete effect; a longer answer is not necessarily better.
+    validations:
+      required: true

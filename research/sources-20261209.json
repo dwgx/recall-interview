@@ -1,0 +1,1138 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "purpose": "公开方法研究、社区观察、源码参照与实际代码复用的来源清单",
+  "scope": "Human recall, autobiographical cues, oral history and personal records; not a systematic review or a validated memory-recovery protocol",
+  "reading_legend": {
+    "A": "原始摘要及元数据",
+    "T": "正文指定部分的定向阅读",
+    "F": "取得的正文文本完整阅读；未必逐表核对出版 PDF 与补充材料",
+    "public_body": "公开正文、首帖或指定章节，具体见 scope",
+    "source_code_review": "读取指定版本文件，执行情况另列"
+  },
+  "decision_legend": {
+    "adopt": "采用的设计原则或明确归属；不自动表示全部功能已实现",
+    "trial": "可选择、待验证的交互或实现参照",
+    "do_not_adopt": "不采用的流程、推论或宣传口径"
+  },
+  "licensing": {
+    "original_analysis": "MIT under the project LICENSE",
+    "cited_works": "Retain their own copyrights and licenses; citation does not relicense them under MIT",
+    "actual_external_code_reuse": [
+      "P1"
+    ],
+    "reference_only_code": [
+      "C14"
+    ],
+    "research_template_code_reuse": "None"
+  },
+  "privacy": "Only method summaries, public source URLs and reading limits are retained. No personal dream narratives, account data or user profiles are included.",
+  "sources": [
+    {
+      "id": "N1",
+      "title": "Event history calendars and question list surveys: A direct comparison of interviewing methods",
+      "authors": "Belli, R. F.; Shay, W. L.; Stafford, F. P.",
+      "year": 2001,
+      "type": "randomized_interview_method_comparison",
+      "doi": "10.1086/320037",
+      "url": "https://doi.org/10.1086/320037",
+      "reading": {
+        "level": "A",
+        "scope": "原始摘要和出版元数据；勘误另列 N1c",
+        "not_read": "主文完整方法和表格未取得；未重新审算其他指标"
+      },
+      "decisions": {
+        "adopt": [
+          "允许空白、修正和近似日期"
+        ],
+        "trial": [
+          "本人时期锚点和跨领域回查"
+        ],
+        "do_not_adopt": [
+          "所有生活史指标均改善",
+          "忽略正式勘误后的搬家显著性主张"
+        ]
+      },
+      "limitations": "部分指标改善同时存在过报；比较标准为较早自报，并非全知真值",
+      "correction_id": "N1c",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N1c",
+      "title": "Errata",
+      "year": 2005,
+      "type": "formal_correction",
+      "doi": "10.1093/poq/nfi013",
+      "url": "https://doi.org/10.1093/poq/nfi013",
+      "additional_urls": [
+        "https://academic.oup.com/poq/article-pdf/69/1/172/5393781/nfi013.pdf"
+      ],
+      "reading": {
+        "level": "F",
+        "scope": "完整单页勘误"
+      },
+      "decisions": {
+        "adopt": [
+          "与 N1 一起报告；Moves agreement 两个 z 值改为 1.29（不显著）和 1.95（p=.05）"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "照抄主文原摘要的笼统搬家改善结论",
+          "宣称勘误推翻全部结果"
+        ]
+      },
+      "corrects": "N1",
+      "limitations": "修正 kappa 标准误及所列检验，不构成对未列指标的新分析",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N2",
+      "title": "Collecting retrospective data: Accuracy of recall after 50 years judged against historical records",
+      "authors": "Berney, L. R.; Blane, D. B.",
+      "year": 1997,
+      "type": "archival_comparison",
+      "doi": "10.1016/S0277-9536(97)00088-9",
+      "url": "https://doi.org/10.1016/S0277-9536(97)00088-9",
+      "additional_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/9351141/",
+        "https://researchinnovation.kingston.ac.uk/en/publications/collecting-retrospective-data-accuracy-of-recall-after-50-years-j-2/"
+      ],
+      "reading": {
+        "level": "A",
+        "scope": "原始摘要及作者机构记录",
+        "not_read": "完整方法、逐项一致率和表格"
+      },
+      "decisions": {
+        "adopt": [
+          "选择有希望被记起与核对的粒度"
+        ],
+        "trial": [
+          "稳定生活阶段和居住地锚点"
+        ],
+        "do_not_adopt": [
+          "life-grid 随机优于自由回忆",
+          "任意半世纪前细节可准确恢复"
+        ]
+      },
+      "limitations": "档案核对某些简单社会人口信息；不是随机优效或治疗研究",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N3",
+      "title": "Using the life grid interview technique in STEM education research",
+      "authors": "Rowland, A. A.; Dounas-Frazer, D. R.; Ríos, L.; Lewandowski, H. J.; Corwin, L. A.",
+      "year": 2019,
+      "type": "methods_commentary_and_field_examples",
+      "doi": "10.1186/s40594-019-0186-z",
+      "url": "https://doi.org/10.1186/s40594-019-0186-z",
+      "reading": {
+        "level": "T",
+        "scope": "正文结构、两个应用、主体性、协作、深度、准确性及反例讨论",
+        "not_read": "全部结尾、补充表格、原始访谈集"
+      },
+      "decisions": {
+        "adopt": [
+          "共同可见、可修改、允许留白"
+        ],
+        "trial": [
+          "少量可改名的网格列"
+        ],
+        "do_not_adopt": [
+          "填满网格即更准确",
+          "隐藏的提示网格"
+        ]
+      },
+      "limitations": "方法与应用实例，不是随机准确率试验或组件拆分验证",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N4",
+      "title": "Online implementation of an event history calendar with formr: A tutorial",
+      "authors": "Wieczorek, L. L.; Tata, C.; Penke, L.; Gerlach, T. M.",
+      "year": 2020,
+      "type": "implementation_tutorial",
+      "doi": "10.1111/pere.12305",
+      "url": "https://doi.org/10.1111/pere.12305",
+      "additional_urls": [
+        "https://doi.org/10.31234/osf.io/h8cs9",
+        "https://www.psych.uni-goettingen.de/de/biopers/publications_department/wieczorek_inpress",
+        "https://osf.io/afzwt/"
+      ],
+      "reading": {
+        "level": "T_preprint_A_published",
+        "scope": "作者预印本开头和定向片段；正式版仅元数据与摘要",
+        "not_read": "完整代码、公开材料、两版逐段差异"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [
+          "从本人容易的一条锚点轨道开始"
+        ],
+        "do_not_adopt": [
+          "教程当准确率试验",
+          "默认收集论文示例中的恋爱关系史"
+        ]
+      },
+      "limitations": "未复制、运行或导入教程模板及代码",
+      "code_use": "not_reused",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N5",
+      "title": "The cognitive interview: The efficacy of a modified mental reinstatement of context procedure for frontline police investigators",
+      "authors": "Dando, C. J.; Wilcock, R.; Milne, R.",
+      "year": 2009,
+      "online_year": 2008,
+      "type": "original_experiment",
+      "doi": "10.1002/acp.1451",
+      "url": "https://doi.org/10.1002/acp.1451",
+      "additional_urls": [
+        "https://research.lancaster-university.uk/en/publications/the-cognitive-interview-the-efficacy-of-a-modified-mental-reinsta/"
+      ],
+      "reading": {
+        "level": "A",
+        "scope": "原始摘要、作者机构出版信息",
+        "not_read": "完整方法和统计表"
+      },
+      "decisions": {
+        "adopt": [
+          "内容由本人提供"
+        ],
+        "trial": [
+          "本人粗略草图或区域图"
+        ],
+        "do_not_adopt": [
+          "表现相近即严格等效",
+          "AI 代画与本人画图效果相同"
+        ]
+      },
+      "limitations": "成人观看犯罪影片后的事件检索，非生成图像或梦研究",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N6",
+      "title": "Protecting eyewitness evidence: Examining the efficacy of a self-administered interview tool",
+      "authors": "Gabbert, F.; Hope, L.; Fisher, R. P.",
+      "year": 2009,
+      "type": "original_experiments",
+      "doi": "10.1007/s10979-008-9146-8",
+      "url": "https://doi.org/10.1007/s10979-008-9146-8",
+      "reading": {
+        "level": "F",
+        "scope": "已取得正文的两项实验方法、编码、结果、讨论与限制",
+        "not_read": "未逐表核对出版 PDF 或后续版本"
+      },
+      "decisions": {
+        "adopt": [
+          "可暂停初始记录",
+          "输入介质选择"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "自定义模板自称正式 SAI",
+          "组合收益单独归给草图",
+          "优于等时长早期自由回忆的未检验主张"
+        ]
+      },
+      "limitations": "实验 1 未将草图纳入评分；实验 2 对照没有早期回忆任务；存在手写负担和人际支持限制",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N7",
+      "title": "Who? What? When? Using a timeline technique to facilitate recall of a complex event",
+      "authors": "Hope, L.; Mullis, R.; Gabbert, F.",
+      "year": 2013,
+      "type": "original_experiments",
+      "doi": "10.1016/j.jarmac.2013.01.002",
+      "url": "https://doi.org/10.1016/j.jarmac.2013.01.002",
+      "additional_urls": [
+        "https://researchportal.port.ac.uk/en/publications/who-what-when-using-a-timeline-technique-to-facilitate-recall-of-/",
+        "https://lorrainehope.com/timeline"
+      ],
+      "reading": {
+        "level": "A_plus_method_page",
+        "scope": "原始摘要、机构摘要、作者方法说明",
+        "not_read": "完整方法与统计表；未列未知样本数或效应量"
+      },
+      "decisions": {
+        "adopt": [
+          "允许未知顺序和局部先后"
+        ],
+        "trial": [
+          "人物与行动分卡再由本人连接"
+        ],
+        "do_not_adopt": [
+          "任何时间线皆有效",
+          "主观片段必须形成全局线性叙事"
+        ]
+      },
+      "limitations": "模拟目击事件任务；实验 1 与自由回忆比较的结果不代表所有任务",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N8",
+      "title": "Who said what and when? A timeline approach to eliciting information and intelligence about conversations, plots, and plans",
+      "authors": "Hope, L.; Gabbert, F.; Kinninger, M.; Kontogianni, F.; Bracey, A.; Hanger, A.",
+      "year": 2019,
+      "type": "original_experiments",
+      "doi": "10.1037/lhb0000329",
+      "url": "https://doi.org/10.1037/lhb0000329",
+      "additional_urls": [
+        "https://researchportal.port.ac.uk/files/13817946/Who_said_what_and_when.pdf"
+      ],
+      "reading": {
+        "level": "T",
+        "scope": "作者稿摘要、实验 2–3 主要方法结果、人物标记、合并分析与总讨论",
+        "not_read": "全部表格和补充材料"
+      },
+      "decisions": {
+        "adopt": [
+          "分别保存人物、话语或行动与归属把握",
+          "同时评价准确率和错误数量"
+        ],
+        "trial": [
+          "本人确认的人物关系连接"
+        ],
+        "do_not_adopt": [
+          "没有错误成本",
+          "关系图单独组件效果已验证",
+          "自动推断动机或社会角色"
+        ]
+      },
+      "limitations": "实验 3 顺序错误差异不显著；实验 2–3 人物描述错误增加；总体错误合并分析增加；关系图与其他组件共同加入",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N9",
+      "title": "Do life-logging technologies support memory for the past? An experimental study using SenseCam",
+      "authors": "Sellen, A. J.; Fogg, A.; Aitken, M. R. F.; Hodges, S.; Rother, C.; Wood, K.",
+      "year": 2007,
+      "type": "experimental_lifelogging_study",
+      "doi": "10.1145/1240624.1240636",
+      "url": "https://doi.org/10.1145/1240624.1240636",
+      "additional_urls": [
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2007/09/Do-life-logging-technologies-support-memory.pdf"
+      ],
+      "reading": {
+        "level": "T",
+        "scope": "作者 PDF 的设计、任务、样本缺失、主要回忆排序识别结果、讨论和结论",
+        "not_read": "未复算数据或从图形估算效应量"
+      },
+      "decisions": {
+        "adopt": [
+          "新想起、从记录得知、推断分开"
+        ],
+        "trial": [
+          "本人选择的照片线索"
+        ],
+        "do_not_adopt": [
+          "主动拍摄必然优于自动拍摄",
+          "自由报告已全量独立核真",
+          "直接外推到梦或临床人群"
+        ]
+      },
+      "limitations": "19 人参加、15 人有完整回忆数据、10 人长期回测；自由报告无法全部独立核实；长期回测复用部分图像；佩戴装置本身可能通过新奇效应影响基线回忆",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "N10",
+      "title": "When participants do the capturing: The role of media in diary studies",
+      "authors": "Carter, S.; Mankoff, J.",
+      "year": 2005,
+      "type": "field_diary_methods_study",
+      "doi": "10.1145/1054972.1055098",
+      "url": "https://doi.org/10.1145/1054972.1055098",
+      "additional_urls": [
+        "https://www.cs.cmu.edu/~io/publications/05CarterCHIEditorial.pdf",
+        "https://doi.org/10.1184/R1/6470684"
+      ],
+      "reading": {
+        "level": "T",
+        "scope": "作者 PDF 的框架、日记结果、音乐节方法结果、媒体比较、注释需求和工具试用",
+        "not_read": "全部背景与引文"
+      },
+      "decisions": {
+        "adopt": [
+          "允许短词或一句口述注释"
+        ],
+        "trial": [
+          "本人解释相关性的照片或物件入口"
+        ],
+        "do_not_adopt": [
+          "媒体丰富度或叙事长度代表真实性"
+        ]
+      },
+      "limitations": "三项实地方法研究及小型工具试用；音乐节部分 7 人；不是独立准确率试验",
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "R1",
+      "title": "Supporting witnesses and victims to invoke episodic retrieval mode: Own-generated verbal- and sketch-reinstatement-of-context retrieval cues improves recall versus interviewer-generated mental reinstatement of context cues",
+      "authors": "Dando, C. J.; Dando, R. V.; Richardson, H.; Osorio Rojas, A.; Taylor, D. A.",
+      "year": 2026,
+      "type": "prior_evidence_original_experiment",
+      "doi": "10.3390/bs16020245",
+      "url": "https://doi.org/10.3390/bs16020245",
+      "additional_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12937890/"
+      ],
+      "reading": {
+        "level": "A_plus_targeted_recheck",
+        "scope": "本次摘要及参与者、提示步骤；衔接既有详细审读",
+        "not_read": "本次未重读整篇"
+      },
+      "decisions": {
+        "adopt": [
+          "保持比较对象明确"
+        ],
+        "trial": [
+          "本人词语和草图"
+        ],
+        "do_not_adopt": [
+          "证明优于无辅助自由回忆",
+          "四次指令即最优剂量"
+        ]
+      },
+      "limitations": "149 人、48 小时延迟；比较访谈者情境提示，没有无辅助自由回忆组",
+      "counted_as_new_source": false,
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "The benefits of a self-generated cue mnemonic for timeline interviewing",
+      "authors": "Kontogianni, F.; Hope, L.; Taylor, P. J.; Vrij, A.; Gabbert, F.",
+      "year": 2018,
+      "type": "prior_evidence_original_study",
+      "doi": "10.1016/j.jarmac.2018.03.006",
+      "url": "https://doi.org/10.1016/j.jarmac.2018.03.006",
+      "reading": {
+        "level": "prior_review_with_author_summary_recheck",
+        "scope": "复用既有审读记录，另核作者实验室说明",
+        "not_read": "本次未重读全文"
+      },
+      "decisions": {
+        "adopt": [
+          "明确编码条件限制"
+        ],
+        "trial": [
+          "本人线索"
+        ],
+        "do_not_adopt": [
+          "线索必能补回未充分编码的信息"
+        ]
+      },
+      "limitations": "既有审读中的优势集中于完整注意条件",
+      "counted_as_new_source": false,
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "Self-generated cues: The role of cue quality in facilitating eyewitness recall",
+      "authors": "Wheeler-Mundy, R. L.; Gabbert, F.; Hope, L.",
+      "year": 2025,
+      "online_year": 2024,
+      "type": "prior_evidence_original_study",
+      "doi": "10.1108/JCP-05-2024-0036",
+      "url": "https://doi.org/10.1108/JCP-05-2024-0036",
+      "reading": {
+        "level": "prior_fulltext_review",
+        "scope": "复用既有全文审读结论",
+        "not_read": "本次未重新审读"
+      },
+      "decisions": {
+        "adopt": [
+          "保留自由叙述优先"
+        ],
+        "trial": [
+          "按困难选择本人线索"
+        ],
+        "do_not_adopt": [
+          "自生线索普遍优于自由回忆"
+        ]
+      },
+      "limitations": "部分本人结构优于他人线索，未显著优于自由回忆",
+      "counted_as_new_source": false,
+      "language": "en",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "C01",
+      "title": "有人会有梦境记录的习惯吗",
+      "type": "community_first_person",
+      "language": "zh",
+      "url": "https://v2ex.com/t/1088832",
+      "published": "2024-11-12",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "topic and 54 public replies"
+      },
+      "decisions": {
+        "adopt": [
+          "低负担原话保存",
+          "通用格式导入导出",
+          "创作独立分支"
+        ],
+        "trial": [
+          "本人关键词",
+          "本人草图",
+          "语音记录"
+        ],
+        "do_not_adopt": [
+          "未经支持的健康或解梦解释",
+          "专用 App 必定优于备忘录"
+        ]
+      },
+      "limitations": "self-reports; unrelated medical and supernatural claims excluded"
+    },
+    {
+      "id": "C02",
+      "title": "Dream Journaling is HARD",
+      "type": "community_first_person",
+      "language": "en",
+      "url": "https://www.reddit.com/r/LucidDreaming/comments/qj2h04/dream_journaling_is_hard/",
+      "published": "2021-10-30",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "topic and public comments"
+      },
+      "decisions": {
+        "adopt": [
+          "低操作步数",
+          "文字和语音选择",
+          "记录与再次体验分开"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "已有文字必能唤起原体验",
+          "推广评论等同独立验证"
+        ]
+      },
+      "limitations": "anecdotes; disclosed developer promotion in thread is not independent validation"
+    },
+    {
+      "id": "C03",
+      "title": "Ask HN: Has journaling improved your life?",
+      "type": "community_first_person",
+      "language": "en",
+      "url": "https://news.ycombinator.com/item?id=35960139",
+      "published": "2023-05-16",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "public discussion body; method and counterexample passages reviewed"
+      },
+      "decisions": {
+        "adopt": [
+          "快速输入",
+          "可携带文本",
+          "搜索和可关闭的回看"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "所有人都应每日记录",
+          "按赞同人数判断效力"
+        ]
+      },
+      "limitations": "benefits and non-benefits coexist; not a representative survey"
+    },
+    {
+      "id": "C04",
+      "title": "「正经人谁写日记啊？」——我为什么写日记以及我的日记记录方法",
+      "type": "developer_first_person",
+      "language": "zh",
+      "url": "https://v2ex.com/t/961421",
+      "published": "2023-08-01",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "author body and public replies"
+      },
+      "decisions": {
+        "adopt": [
+          "事件、记录、修改日期分开",
+          "快捷保存"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "个人估计比例当人口统计"
+        ]
+      },
+      "limitations": "product author; personal percentages are not measured population statistics"
+    },
+    {
+      "id": "C05",
+      "title": "让你拥有专属的小世界，我们开发了「心光 -AI 生活记录伴侣」App",
+      "type": "developer_product_account",
+      "language": "zh",
+      "url": "https://sspai.com/post/81865",
+      "published": "2023-08-08",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "article body"
+      },
+      "decisions": {
+        "adopt": [
+          "内容先行",
+          "可选元数据后置",
+          "稳定事件排序"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "未经独立核验的市场唯一性或效力宣传"
+        ]
+      },
+      "limitations": "declared commercial interest; reject market-wide uniqueness and effectiveness claims"
+    },
+    {
+      "id": "C06",
+      "title": "App+1 | 在照片上写日记，用「画外音」记录背后的故事",
+      "type": "product_review_with_personal_context",
+      "language": "zh",
+      "url": "https://sspai.com/post/58322",
+      "published": "2020-01-09",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "article body"
+      },
+      "decisions": {
+        "adopt": [
+          "故事与照片来源绑定",
+          "可携带性"
+        ],
+        "trial": [
+          "小批次本人照片入口"
+        ],
+        "do_not_adopt": [
+          "历史评测功能当作当前已验证行为"
+        ]
+      },
+      "limitations": "historical feature review; current app availability, prices and metadata interoperability not verified"
+    },
+    {
+      "id": "C07",
+      "title": "清醒梦/记梦",
+      "type": "community_howto_translation",
+      "language": "zh",
+      "url": "https://zh.wikibooks.org/wiki/清醒梦/记梦",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "current page body"
+      },
+      "decisions": {
+        "adopt": [
+          "允许片段及未知顺序"
+        ],
+        "trial": [
+          "本人草图",
+          "一次可选倒序提示"
+        ],
+        "do_not_adopt": [
+          "未经支持的睡眠安排或异常体验解释",
+          "译稿当独立中文效果复制"
+        ]
+      },
+      "limitations": "English translation marked for proofreading; not independent Chinese experimental evidence; sleep-timing and extraordinary claims excluded"
+    },
+    {
+      "id": "C08",
+      "title": "夢日記の書き方",
+      "type": "first_person_blog",
+      "language": "ja",
+      "url": "https://ameblo.jp/tm5193/entry-12200090280.html",
+      "published": "2016-09-16",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "article body"
+      },
+      "decisions": {
+        "adopt": [
+          "原始记录与清稿分层",
+          "便携备份"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "特殊体验诱导方法"
+        ]
+      },
+      "limitations": "personal account; induction claims not adopted"
+    },
+    {
+      "id": "C09",
+      "title": "1年間夢日記をつけてみました",
+      "type": "first_person_blog",
+      "language": "ja",
+      "url": "https://note.com/ykthdnr/n/ncb49fb4701b7",
+      "published": "2024-11-30",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "article body; dream examples not copied or used for queries"
+      },
+      "decisions": {
+        "adopt": [
+          "来源类型与不确定性标注"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "单个自报推导一般危害",
+          "未核实的机制解释"
+        ]
+      },
+      "limitations": "single self-report; no diagnosis, general harm claim, or causal inference"
+    },
+    {
+      "id": "C10",
+      "title": "Superior Autobiographical Memory: Remembering Every Day of Your Life",
+      "type": "community_article_and_comments",
+      "language": "en",
+      "url": "https://artofmemory.com/blog/superior-autobiographical-memory/",
+      "requested_url": "https://artofmemory.com/wiki/Developing_Autobiographical_Memory/",
+      "published": "2012-01-29",
+      "updated": "2024-01-31",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "redirect target body and old comments"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [
+          "已记录材料的个人日历索引"
+        ],
+        "do_not_adopt": [
+          "前向编码经验证明旧梦恢复",
+          "特殊记忆个案成为人人可达目标"
+        ]
+      },
+      "limitations": "actual page differs from search result; prospective encoding/rehearsal is not proof of old-dream recovery"
+    },
+    {
+      "id": "C11",
+      "title": "Controversial, what is the point of mnemonics?",
+      "type": "community_first_person",
+      "language": "en",
+      "url": "https://forum.artofmemory.com/t/controversial-what-is-the-point-of-mnemonics/75924",
+      "published": "2022-08-15",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "first post only"
+      },
+      "decisions": {
+        "adopt": [
+          "维护成本和本人价值作为评价项"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "强制每日复习",
+          "个人反例证明记忆术普遍无效"
+        ]
+      },
+      "limitations": "counterexample to universal claims; not proof mnemonic methods are generally ineffective"
+    },
+    {
+      "id": "C12",
+      "title": "口述歷史訪談與老照片蒐集",
+      "type": "public_teaching_practice",
+      "language": "zh-Hant",
+      "url": "https://webapp.yuntech.edu.tw/CourPlan/1002/10023113.html",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "course page body"
+      },
+      "decisions": {
+        "adopt": [
+          "跳过问题",
+          "复述核对",
+          "照片背景与来源"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "照抄敏感信息收集项或引导性题库"
+        ]
+      },
+      "limitations": "date unspecified; do not copy entire questionnaire or personal-data collection defaults"
+    },
+    {
+      "id": "C13",
+      "title": "StoryCorps @ your library: A Toolkit for Success",
+      "type": "institutional_community_practice",
+      "language": "en",
+      "url": "https://www.ala.org/sites/default/files/tools/content/SCL_DIY_Guide_2014.pdf",
+      "published": "2014",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "public_body",
+        "scope": "PDF extracted; interview and preservation sections reviewed"
+      },
+      "decisions": {
+        "adopt": [
+          "讲述者控制",
+          "开放提问",
+          "灵活提纲",
+          "保存与公开分别决定"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "固定时长成为产品门槛",
+          "口述史工具包当梦恢复试验"
+        ]
+      },
+      "limitations": "practice toolkit, not dream-recovery study; format duration is not a product requirement"
+    },
+    {
+      "id": "C14",
+      "title": "oneui-DreamDiary",
+      "type": "source_audit",
+      "language": "code/English/German/Chinese",
+      "url": "https://github.com/SimonBumiller/oneui-DreamDiary",
+      "requested_url": "https://github.com/TrainerSnow/oneui-DreamDiary",
+      "reviewed_at": "2026-12-09",
+      "reading": {
+        "level": "source_code_review",
+        "scope": "repository metadata, tree, README, LICENSE header and 10 implementation/test files"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [
+          "记录与关系一起导出的设计参照"
+        ],
+        "do_not_adopt": [
+          "复制或移植 GPL 实现",
+          "未运行却声称通过测试",
+          "源码存在证明访谈效力"
+        ]
+      },
+      "limitations": "not built, installed or tested; does not establish interview efficacy",
+      "code_use": "reference_only_no_copy_or_port",
+      "ref": "7b1bd194946767c61aeeb9648aa47c4863b8039d",
+      "ref_date": "2024-11-01",
+      "branch": "master",
+      "license": "GNU GPL Version 3, LICENSE header inspected",
+      "execution": "Not built, installed, or tested during this review",
+      "files_read": [
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/README.md",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/LICENSE",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/database/src/main/java/com/snow/diary/core/database/model/DreamEntity.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/feature/export/src/main/java/com/snow/diary/feature/export/ExportFIletypes.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/feature/export/src/main/java/com/snow/diary/feature/export/screen/ExportViewModel.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/feature/dreams/src/main/java/com/snow/diary/feature/dreams/screen/add/AddDreamViewModel.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/io/src/main/java/com/snow/diary/core/io/data/SerializableIOData.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/io/src/main/java/com/snow/diary/core/io/exporting/impl/JSONExportAdapter.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/io/src/main/java/com/snow/diary/core/io/importing/impl/JSONImportAdapter.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/io/src/test/java/com/snow/diary/io/ImportExportAdapterTest.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/domain/src/main/java/com/snow/diary/core/domain/action/io/GetIOData.kt",
+        "https://github.com/SimonBumiller/oneui-DreamDiary/blob/7b1bd194946767c61aeeb9648aa47c4863b8039d/core/io/src/main/java/com/snow/diary/core/io/data/serialization/DateSerializer.kt"
+      ]
+    },
+    {
+      "id": "P1",
+      "title": "parents-memoir",
+      "type": "actual_code_reuse",
+      "url": "https://github.com/420692023-netizen/parents-memoir",
+      "reading": {
+        "level": "project_reuse_record",
+        "scope": "原话追溯脚本的实际改编归属；本轮未重新审查整个上游仓库"
+      },
+      "decisions": {
+        "adopt": [
+          "原话追溯脚本的已记录改编，保留上游 MIT 版权与许可"
+        ],
+        "trial": [],
+        "do_not_adopt": [
+          "把其他研究或参考仓库误列为已复用代码"
+        ]
+      },
+      "license": "MIT",
+      "code_use": "adapted_quote_trace_code",
+      "reviewed_at": "2026-12-09"
+    }
+  ],
+  "access_gaps": [
+    {
+      "id": "X01",
+      "title": "如何清楚地记录自己做的梦的内容？",
+      "url": "https://www.zhihu.com/question/523558758",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "页面拒绝访问，未取得正文"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "target_http_error",
+      "http_status": 403,
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X02",
+      "title": "怎样记住自己的梦？",
+      "url": "https://www.zhihu.com/question/20601143/answer/51906382",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "页面拒绝访问，未取得正文"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "target_http_error",
+      "http_status": 403,
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X03",
+      "title": "记梦器小组",
+      "url": "https://m.douban.com/group/Dreamrecorder/",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "读取超时，未取得正文"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "timeout",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X04",
+      "title": "MMR (Mental Map Recall) — A whole new way of Recalling and Journaling your dreams",
+      "url": "https://dreamviews.com/dream-signs-recall/136753-mmr-mental-map-recall-whole-new-way-recalling-journaling-your-dreams.html",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "未取得正文；其他公开读取亦未成功"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "bot_blocked",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X05",
+      "title": "the great recall barrier from hell",
+      "url": "https://dreamviews.com/dream-signs-recall/167049-great-recall-barrier-hell.html",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "未取得正文；其他公开读取亦未成功"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "bot_blocked",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X06",
+      "title": "Help! Problems with Dream Recall!",
+      "url": "https://dreamviews.com/dream-signs-recall/153273-help-problems-dream-recall.html",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "未取得正文；其他公开读取亦未成功"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "bot_blocked",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X07",
+      "title": "夢日記の書き方講座",
+      "url": "https://note.com/dare_ef/n/nbbd5aebd547b",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "页面未找到"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "page_not_found",
+      "http_status": 404,
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X08",
+      "title": "夢日記を続けるメリット・デメリット",
+      "url": "https://note.com/dare_ef/n/ndf74be7a3f80",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "页面未找到"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "page_not_found",
+      "http_status": 404,
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X09",
+      "title": "Comment vous rappeler de vos rêves le matin ?",
+      "url": "https://www.attrape-songes.com/forum/acces-libre-vous-etes-nouveaux/comment-vous-rappeler-de-vos-reves-le-matin/",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "只取得导航与主题标题"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "shell_only",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X10",
+      "title": "Tenir un journal des rêves",
+      "url": "https://rever-lucide.com/journal",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "未取得正文"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "empty_content",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X11",
+      "title": "can't remember my dreams?",
+      "url": "https://reddit.com/r/LucidDreaming/comments/11an63o/cant_remember_my_dreams",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "no_substantive_body",
+        "scope": "只取得验证页面"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不以搜索摘要替代正文，不用于方法效果判断"
+        ]
+      },
+      "status": "human_verification_page",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X12",
+      "title": "I would like to be able to remember every day that passes",
+      "url": "https://forum.artofmemory.com/t/i-would-like-to-be-able-to-remember-every-day-that-passes/27415",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "first_post",
+        "scope": "仅首帖，未取得足够方法细节"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不作为额外方法证据"
+        ]
+      },
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "id": "X13",
+      "title": "Art of Memory: autobiographical-memory discussion, specific reply",
+      "url": "https://forum.artofmemory.com/t/severely-deficient-autobiographical-memory-sdam/96386/3",
+      "type": "public_community_candidate",
+      "reading": {
+        "level": "first_post_only",
+        "scope": "请求特定回复时只取得首帖，没有取得预期长期实践回复"
+      },
+      "decisions": {
+        "adopt": [],
+        "trial": [],
+        "do_not_adopt": [
+          "不采用摘要中的实践数字或个人状况描述"
+        ]
+      },
+      "reviewed_at": "2026-12-09"
+    }
+  ],
+  "coverage": {
+    "core": [
+      "Chinese public communities and practice materials",
+      "English public communities, studies and practice materials"
+    ],
+    "limited": [
+      "Two Japanese personal-method articles"
+    ],
+    "not_substantively_covered": [
+      "French discussion bodies",
+      "Private or sign-in-only communities",
+      "Other languages and diverse participant groups"
+    ],
+    "claim": "No claim of exhaustive global coverage; source or search counts are not effect measures"
+  }
+}

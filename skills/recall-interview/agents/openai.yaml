@@ -1,0 +1,4 @@
+interface:
+  display_name: 回忆访谈 · Recall Interview
+  short_description: 承接已有讲述，以可选角色逐轮澄清回忆、事件和体验，并保留来源与不确定性
+  default_prompt: 使用 $recall-interview，从已有上下文继续，以冷静调查员风格帮助我描述一段经历，需要追问时，一次只问一个有依据的问题。

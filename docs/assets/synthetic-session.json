@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "mode": "recall",
+  "persona": "calm-investigator",
+  "demo_metadata": {
+    "synthetic": true,
+    "locale": "zh-CN",
+    "selected_anchor": "scene",
+    "generation": "prewritten_offline_rules",
+    "notice": "所有材料均为合成示例，不是真实访谈记录，也不用于测量回忆准确率。"
+  },
+  "records": [
+    {
+      "id": "U1",
+      "speaker": "user",
+      "text": "展厅里有一扇门，可能是蓝色的。",
+      "source_timestamp": null,
+      "reply_to": null,
+      "correction_of": []
+    },
+    {
+      "id": "U2",
+      "speaker": "user",
+      "text": "我跟另一个人在门旁边，但想不起那个人是谁。",
+      "source_timestamp": null,
+      "reply_to": null,
+      "correction_of": []
+    },
+    {
+      "id": "U3",
+      "speaker": "user",
+      "text": "我就是知道接下来要离开，但想不起这种知道从哪里来。",
+      "source_timestamp": null,
+      "reply_to": null,
+      "correction_of": []
+    },
+    {
+      "id": "U4",
+      "speaker": "user",
+      "text": "我先讲了那扇门，再讲旁边的人；但经历时的先后，我不确定。",
+      "source_timestamp": null,
+      "reply_to": null,
+      "correction_of": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "报告展厅有门；颜色可能是蓝色。",
+      "origin": "reported_experience",
+      "source_refs": [
+        {
+          "record_id": "U1",
+          "quote": "展厅里有一扇门，可能是蓝色的。"
+        }
+      ],
+      "qualifiers": [
+        "可能"
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "报告自己和另一个人在门旁边；想不起对方身份。",
+      "origin": "reported_experience",
+      "source_refs": [
+        {
+          "record_id": "U2",
+          "quote": "我跟另一个人在门旁边，但想不起那个人是谁。"
+        }
+      ],
+      "qualifiers": [
+        "想不起"
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "报告直接知道接下来要离开；想不起这种知道的来源。",
+      "origin": "reported_knowing",
+      "source_refs": [
+        {
+          "record_id": "U3",
+          "quote": "我就是知道接下来要离开，但想不起这种知道从哪里来。"
+        }
+      ],
+      "qualifiers": [
+        "想不起"
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "叙述中先讲门、再讲人；经历中的先后不确定。",
+      "origin": "reported_experience",
+      "source_refs": [
+        {
+          "record_id": "U4",
+          "quote": "我先讲了那扇门，再讲旁边的人；但经历时的先后，我不确定。"
+        }
+      ],
+      "qualifiers": [
+        "不确定"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "C1",
+      "to": "C2",
+      "kind": "narration_order",
+      "origin": "reported_experience",
+      "source_refs": [
+        {
+          "record_id": "U4",
+          "quote": "我先讲了那扇门，再讲旁边的人；但经历时的先后，我不确定。"
+        }
+      ]
+    }
+  ],
+  "example": {
+    "mode": "recall",
+    "persona": "calm-investigator",
+    "action": "elaborate",
+    "public_reply": "你记得门在展厅里，颜色还是“可能是蓝色”。关于门的位置，你目前记得什么？",
+    "next_question": "关于门的位置，你目前记得什么？",
+    "question_target": "门的位置",
+    "anchor_refs": [
+      {
+        "record_id": "U1",
+        "quote": "展厅里有一扇门，可能是蓝色的。"
+      }
+    ],
+    "updates": []
+  }
+}

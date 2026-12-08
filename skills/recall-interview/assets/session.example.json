@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "mode": "organize",
+  "persona": "precise-recorder",
+  "records": [
+    {"id": "U1", "speaker": "user", "text": "合成示例：博物馆那扇门可能是蓝色的，我不确定。", "source_timestamp": null, "reply_to": null, "correction_of": []}
+  ],
+  "claims": [
+    {"id": "C1", "text": "门可能是蓝色的，尚不确定。", "origin": "reported_experience", "source_refs": [{"record_id": "U1", "quote": "那扇门可能是蓝色的，我不确定"}], "qualifiers": ["可能", "不确定"]}
+  ],
+  "relations": []
+}

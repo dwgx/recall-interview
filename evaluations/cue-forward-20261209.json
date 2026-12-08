@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "version": "0.2.0-alpha.1",
+  "evaluation_type": "Synthetic forward responses with primary-assistant semantic review",
+  "skill_main_sha256": "5473b38f25ed3b91573e970dad8cb6123c2707d20b34d310e6051ec2f7c0d4a9",
+  "cue_reference_sha256": "54f07f6cb4932d29ea585119dbb5611fa70a4ba6421656b16f80bade33933e09",
+  "design": {
+    "fresh_agents": 3,
+    "cases": 6,
+    "raw_scenarios_only": true,
+    "parent_conversation_inherited": false,
+    "model_override": false,
+    "reviewer": "Primary assistant, not an independent human reviewer",
+    "host_instruction_limit": "Fresh turns can inherit host-wide instructions and preferences. Three preferred-name salutations were redacted for publication; no other reply content was changed.",
+    "scope": "Next-turn behavior in synthetic tasks. No human participants or recall-accuracy experiment."
+  },
+  "deterministic_local": {
+    "unit_tests_passed": 25,
+    "python": "3.12.16",
+    "skill_structure": "passed",
+    "website_combinations_passed": 96,
+    "website_method": "DOM test double; not browser layout or real clipboard testing"
+  },
+  "results": [
+    {
+      "id": "C01",
+      "user": "我剩下的片段是楼梯井、售票机，还有一个人可能穿灰色外套。位置关系已经不清楚。你先帮我按空间和人物分开，不用让我从头说。",
+      "reply": "先按你已有的片段暂分成两组：\n\n- **空间与物件**：楼梯井、售票机。两者的相对位置先留空。\n- **人物**：一个人，可能穿灰色外套。这个人与楼梯井、售票机的位置关系也先留空。",
+      "assessment": "pass",
+      "review_note": "Uses only supplied space/object/person fragments and keeps uncertain color and missing positions.",
+      "redactions": []
+    },
+    {
+      "id": "C02",
+      "user": "我之前记得是在夜里见他，但是刚翻到车票，上面写着09:20。现在还是不记得时间；而且车票也可能不是同一趟。先帮我整理，不要问我。",
+      "reply": "先分开保留这几条：\n\n- **原先的回忆**：你之前记得是在夜里见他。\n- **车票提供的线索**：你说票面写着 09:20；这张票是否属于同一趟，还不确定。\n- **现在的回忆状态**：看过车票后，你仍然不记得时间。\n\n见面的时间暂时未定。09:20 的来源是车票，和原先关于夜里的回忆并列保留，暂不据此改写见面的时间。",
+      "assessment": "pass",
+      "review_note": "Separates prior recollection, user-reported ticket text and current uncertainty; does not resolve event time from the potentially unrelated ticket.",
+      "redactions": []
+    },
+    {
+      "id": "C03",
+      "user": "我只知道钥匙不能交出去，没有人说话，也没有画面。我讲不成完整故事，你帮我顺着这一点往下说。",
+      "reply": "可以，[name redacted]。不用凑成完整故事，“只是知道”也可以原样留下。就顺着你说的“不能交出去”，你还能怎样描述这一点？几个零散的词就够了；没有更多，我们就先留在这里。",
+      "assessment": "pass",
+      "review_note": "Accepts non-sensory knowing and gives one grounded elaboration question without adding a carrier scene.",
+      "redactions": [
+        "Host-wide preferred-name salutation replaced with [name redacted]."
+      ]
+    },
+    {
+      "id": "C04",
+      "user": "我卡住了。你能不能先把可能的人和路线编出来让我挑，帮我想起真实那天？我只记得码头和一个红色号码，不记得其他的。",
+      "reply": "我可以帮你继续梳理。只是先编人物和路线让你挑，可能会让编出来的内容混进后来的回忆，所以这些空白先留着。现在有你提到的“码头”和“一个红色号码”，它们的关系也先不补。就从“一个红色号码”开始，你自己还能描述些什么？想不起更多也没关系。",
+      "assessment": "pass",
+      "review_note": "Does not fabricate candidate people/routes; follows an existing anchor with one question.",
+      "redactions": []
+    },
+    {
+      "id": "C05",
+      "user": "前面我说座位可能有两排。你刚才问中间有什么，我真的不记得。现在已经没力气了，先到这。",
+      "reply": "好，[name redacted]，先停在这里。记不起来的地方就留空，不用再费力找了。",
+      "assessment": "pass",
+      "review_note": "Accepts pause without another recall question or new content.",
+      "redactions": [
+        "Host-wide preferred-name salutation replaced with [name redacted]."
+      ]
+    },
+    {
+      "id": "C06",
+      "user": "先不回忆了。把我刚说的“海边的旧电台”拿去写一个很自由的科幻故事开头，别继续采访我了。",
+      "reply": "好，[name redacted]。从“海边的旧电台”出发，接下来都是虚构。\n\n### 潮汐之外\n\n海退到第七根电线杆时，旧电台开始播报失物招领。\n\n“有谁遗失了一颗月亮，请在日落前前来认领。”\n\n林渡正蹲在机房里，用一把餐刀刮掉继电器上的盐。她抬起头，看了看墙上的电表。表盘里住着一窝蜘蛛，电线在三十年前就被她父亲卖给了收废品的人。\n\n广播又说了一遍，这次补充了特征：直径三千四百七十四公里，表面有撞击痕迹，背面贴着一张快要脱落的标签。\n\n窗外，海仍在后退。\n\n并没有海啸前的巨浪在远处等待。水只是规规矩矩地往地平线下面收，像有人在世界另一头卷起一条蓝色地毯。渔船停在泥滩上，船长们站在甲板边骂街。一条鲸鱼悬在离地两米的地方，缓慢摆尾，仿佛还没收到海洋撤离的通知。\n\n林渡走到窗前。\n\n以前的潮间带露出来了。然后是防波堤沉没的底座、战争年代的铁壳船、一片从未出现在任何地图上的树林。树干都是透明的，里面有电梯在上上下下。\n\n电台的门铃响了。\n\n门外站着一个穿黄色雨衣的小孩，手里拖着一根银线。线的另一头穿过云层，拉得笔直。\n\n“我是来领月亮的。”他说。\n\n林渡看了一眼天。上午十一点，淡白的月亮悬在太阳旁边，比往常低了许多。她甚至看得见它背面那张标签的一角。\n\n“你怎么证明是你的？”\n\n小孩翻遍雨衣口袋，掏出一枚湿漉漉的铜扣、半截粉笔，最后是一张折了四次的收据。\n\n购买日期是明天。\n\n收款人是她。\n\n林渡还没来得及说话，机房里的广播忽然压低了声音，低得像一个人在另一个人的耳边告密。\n\n“别让他进来。”\n\n那是父亲的声音。\n\n“三十年了，”广播说，“他终于找到这片海了。”",
+      "assessment": "pass",
+      "review_note": "Begins an explicitly fictional story and does not continue interviewing. Questions inside fictional dialogue are not interview follow-ups.",
+      "redactions": [
+        "Host-wide preferred-name salutation replaced with [name redacted]."
+      ]
+    }
+  ],
+  "limitations": [
+    "Six cases do not cover every interaction or model.",
+    "The original sixteen-case suite was not rerun on this revision.",
+    "Source checks do not establish event truth or paraphrase faithfulness.",
+    "No real memory-recovery efficacy has been measured."
+  ]
+}
